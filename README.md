@@ -304,6 +304,23 @@ com `avaliar_roi.py` sobre as originais (seção 6.5).
 
 ## 6. Experimentos do artigo
 
+### 6.0 Tudo de uma vez (recomendado)
+
+No notebook do laboratório (Linux, ligado na rede do robô, com o servidor rodando na 5051):
+
+```bash
+cd ~/ANYmal-relatorio_versao_nova && git pull && bash rede/rodar_tudo.sh
+```
+
+Pede a senha do robô uma vez e roda sozinho (~2 h), sem deixar o notebook dormir:
+diagnóstico de rede, bloco **destino** (3 Mbit/s + 167 ms só para o notebook, as 9 condições
+`original 600/35 800/45 1200/70 1600/85 roi:600/35 roi:800/45 roi:1200/70 roi:1600/85` × 3) e
+bloco **sem_limite** (as mesmas 9 × 3, para o tempo de processamento puro). Desliga o limitador
+no fim, mesmo com erro ou Ctrl+C. Opcional: `INCLUIR_ARTIGO=1` acrescenta uma transferência
+real com o limitador antigo (robô deitado!). Tudo vai para `resultados/<data>/`:
+`resumo_geral.md`, `metodologia.md` (os comandos `tc` exatos e a justificativa),
+`tc/` (o que estava aplicado e o ping de cada bloco) e os CSVs de cada bloco.
+
 ### 6.1 Limitar a rede
 
 Substitui os comandos `tc` digitados à mão:
@@ -498,6 +515,8 @@ levam alguns minutos para 169 fotos; `--rapido` calcula em meia resolução e
 | `rede/limitar.sh` | robô | aplica, mostra e remove o limite de rede |
 | `rede/diagnostico_rede.sh` | robô | diagnóstico da queda de vazão (seção 6.2) |
 | `rede/analisar_diagnostico.py` | robô ou PC | resume a pasta do diagnóstico |
+| `rede/rodar_tudo.sh` | notebook | roda diagnóstico + todos os experimentos sozinho e sobe os resultados |
+| `rede/juntar_resultados.py` | notebook ou PC | junta os blocos de uma rodada em `resumo_geral.md` |
 | `experimento_pc.py` | PC | matriz de experimentos e tempos de entrega |
 | `avaliar_roi.py` | PC | métricas de qualidade de cada condição, recomprimindo as originais |
 | `comparar_imagens.py` | PC | compara os ZIPs baixados com as originais (tamanhos, métricas, figuras HD) |
