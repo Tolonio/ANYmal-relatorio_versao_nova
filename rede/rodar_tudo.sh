@@ -94,6 +94,7 @@ final() {
 trap final EXIT
 trap 'exit 130' INT TERM
 
+export PYTHONUNBUFFERED=1   # sem isso o python guarda a saída (vai por pipe para o tee) e a tela parece travada
 exec > >(tee -a "$LOG") 2>&1
 echo "== $(date) | notebook $MEU_IP -> robô $ROBO =="
 echo "blocos: $BLOCOS | condições: $CONDICOES | repetições: $REPETICOES (sem limite: $REP_SEM_LIMITE)"
