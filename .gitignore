@@ -1,6 +1,5 @@
-# fotos e resultados da planta ficam fora (as marcações em anotacoes_roi/ vão junto)
+# fotos da planta ficam fora; os resultados dos experimentos (CSVs, logs, diagnósticos) vão junto
 conferencia/
-resultados*/
 experimento*/
 !experimento_pc.py
 *.zip

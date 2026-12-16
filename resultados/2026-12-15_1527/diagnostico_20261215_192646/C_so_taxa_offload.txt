@@ -1,0 +1,2 @@
+tcp-segmentation-offload: on
+generic-segmentation-offload: on

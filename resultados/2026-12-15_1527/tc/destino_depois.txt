@@ -1,0 +1,30 @@
+# 2026-12-15T18:01:28-03:00  robô 192.168.0.169  interface enp0s31f6  (destino_depois)
+qdisc htb 1: root refcnt 2 r2q 10 default 0x20 direct_packets_stat 0 direct_qlen 1000
+ Sent 3008290948 bytes 2010430 pkt (dropped 2160, overlimits 1053787 requeues 0) 
+ backlog 138b 1p requeues 0
+qdisc netem 10: parent 1:10 limit 140 delay 167ms
+ Sent 3007720142 bytes 2005213 pkt (dropped 2160, overlimits 0 requeues 0) 
+ backlog 138b 1p requeues 0
+qdisc fq_codel 20: parent 1:20 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 570806 bytes 5217 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 190 drop_overlimit 0 new_flow_count 5139 ecn_mark 0
+  new_flows_len 1 old_flows_len 0
+
+class htb 1:10 root leaf 10: prio 0 rate 3Mbit ceil 3Mbit burst 15Kb cburst 15Kb 
+ Sent 3007720142 bytes 2005213 pkt (dropped 2160, overlimits 1053787 requeues 0) 
+ backlog 912b 2p requeues 0
+ lended: 1064957 borrowed: 0 giants: 0
+ tokens: 635416 ctokens: 635416
+
+class htb 1:20 root leaf 20: prio 0 rate 1Gbit ceil 1Gbit burst 1600b cburst 1600b 
+ Sent 570806 bytes 5217 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+ lended: 5217 borrowed: 0 giants: 0
+ tokens: 176 ctokens: 176
+
+
+filter parent 1: protocol ip pref 1 u32 chain 0 
+filter parent 1: protocol ip pref 1 u32 chain 0 fh 800: ht divisor 1 
+filter parent 1: protocol ip pref 1 u32 chain 0 fh 800::800 order 2048 key ht 800 bkt 0 *flowid 1:10 not_in_hw 
+  match c0a80005/ffffffff at 16

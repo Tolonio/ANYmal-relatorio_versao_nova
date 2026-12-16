@@ -1,0 +1,25 @@
+PING 192.168.0.5 (192.168.0.5) 56(84) bytes of data.
+64 bytes from 192.168.0.5: icmp_seq=1 ttl=64 time=167 ms
+64 bytes from 192.168.0.5: icmp_seq=2 ttl=64 time=168 ms
+64 bytes from 192.168.0.5: icmp_seq=3 ttl=64 time=320 ms
+64 bytes from 192.168.0.5: icmp_seq=4 ttl=64 time=374 ms
+64 bytes from 192.168.0.5: icmp_seq=5 ttl=64 time=421 ms
+64 bytes from 192.168.0.5: icmp_seq=6 ttl=64 time=471 ms
+64 bytes from 192.168.0.5: icmp_seq=7 ttl=64 time=513 ms
+64 bytes from 192.168.0.5: icmp_seq=8 ttl=64 time=572 ms
+64 bytes from 192.168.0.5: icmp_seq=9 ttl=64 time=686 ms
+64 bytes from 192.168.0.5: icmp_seq=10 ttl=64 time=865 ms
+64 bytes from 192.168.0.5: icmp_seq=11 ttl=64 time=1106 ms
+64 bytes from 192.168.0.5: icmp_seq=12 ttl=64 time=1414 ms
+64 bytes from 192.168.0.5: icmp_seq=13 ttl=64 time=1746 ms
+64 bytes from 192.168.0.5: icmp_seq=14 ttl=64 time=2167 ms
+64 bytes from 192.168.0.5: icmp_seq=15 ttl=64 time=2662 ms
+64 bytes from 192.168.0.5: icmp_seq=16 ttl=64 time=3182 ms
+64 bytes from 192.168.0.5: icmp_seq=17 ttl=64 time=3688 ms
+64 bytes from 192.168.0.5: icmp_seq=18 ttl=64 time=4182 ms
+64 bytes from 192.168.0.5: icmp_seq=19 ttl=64 time=4685 ms
+64 bytes from 192.168.0.5: icmp_seq=20 ttl=64 time=5182 ms
+
+--- 192.168.0.5 ping statistics ---
+20 packets transmitted, 20 received, 0% packet loss, time 19070ms
+rtt min/avg/max/mdev = 167.434/1728.546/5181.737/1593.981 ms, pipe 4

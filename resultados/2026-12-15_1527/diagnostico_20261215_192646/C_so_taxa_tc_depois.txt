@@ -1,0 +1,3 @@
+qdisc tbf 1: root refcnt 2 rate 3Mbit burst 4Kb lat 400ms 
+ Sent 7646596 bytes 5144 pkt (dropped 0, overlimits 10573 requeues 0) 
+ backlog 4287446256b 0p requeues 0

@@ -1,0 +1,2 @@
+fotos na inspeção: 169
+/dev/sda4       106G   64G   37G  64% /home

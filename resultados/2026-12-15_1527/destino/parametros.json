@@ -1,0 +1,140 @@
+{
+  "robo": "http://192.168.0.169:5051",
+  "missao": "/home/integration/.ros/reports/2026-05-20",
+  "condicoes": [
+    "original",
+    "600/35",
+    "800/45",
+    "1200/70",
+    "1600/85",
+    "roi:600/35",
+    "roi:800/45",
+    "roi:1200/70",
+    "roi:1600/85"
+  ],
+  "repeticoes": 3,
+  "saida": "/home/d021/ANYmal-relatorio_versao_nova/resultados/2026-12-15_1527/destino",
+  "semente": 2026,
+  "sem_embaralhar": false,
+  "sem_coletor": false,
+  "salvar_zips": false,
+  "pausa": 10,
+  "pausa_antes_download": 0,
+  "ping_host": null,
+  "rotulo": "destino (2026-12-15_1527)",
+  "intervalo": 1.0,
+  "tempo_max_processamento": 3600,
+  "timeout_download": 120,
+  "simular": false,
+  "plano": [
+    [
+      1,
+      "roi:1200/70"
+    ],
+    [
+      1,
+      "1200/70"
+    ],
+    [
+      1,
+      "800/45"
+    ],
+    [
+      1,
+      "roi:1600/85"
+    ],
+    [
+      1,
+      "original"
+    ],
+    [
+      1,
+      "roi:800/45"
+    ],
+    [
+      1,
+      "1600/85"
+    ],
+    [
+      1,
+      "roi:600/35"
+    ],
+    [
+      1,
+      "600/35"
+    ],
+    [
+      2,
+      "roi:600/35"
+    ],
+    [
+      2,
+      "800/45"
+    ],
+    [
+      2,
+      "original"
+    ],
+    [
+      2,
+      "600/35"
+    ],
+    [
+      2,
+      "1200/70"
+    ],
+    [
+      2,
+      "1600/85"
+    ],
+    [
+      2,
+      "roi:800/45"
+    ],
+    [
+      2,
+      "roi:1200/70"
+    ],
+    [
+      2,
+      "roi:1600/85"
+    ],
+    [
+      3,
+      "roi:1200/70"
+    ],
+    [
+      3,
+      "roi:1600/85"
+    ],
+    [
+      3,
+      "800/45"
+    ],
+    [
+      3,
+      "roi:600/35"
+    ],
+    [
+      3,
+      "1200/70"
+    ],
+    [
+      3,
+      "original"
+    ],
+    [
+      3,
+      "roi:800/45"
+    ],
+    [
+      3,
+      "1600/85"
+    ],
+    [
+      3,
+      "600/35"
+    ]
+  ],
+  "inicio": "2026-12-15T15:30:57.710271"
+}

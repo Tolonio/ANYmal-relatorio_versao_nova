@@ -1,0 +1,11 @@
+qdisc htb 1: root refcnt 2 r2q 10 default 0x20 direct_packets_stat 0 direct_qlen 1000
+ Sent 20164039 bytes 13789 pkt (dropped 6, overlimits 6984 requeues 0) 
+ backlog 743b 5p requeues 0
+qdisc netem 10: parent 1:10 limit 140 delay 167ms
+ Sent 20155057 bytes 13704 pkt (dropped 6, overlimits 0 requeues 0) 
+ backlog 743b 5p requeues 0
+qdisc fq_codel 20: parent 1:20 limit 10240p flows 1024 quantum 1514 target 5ms interval 100ms memory_limit 32Mb ecn drop_batch 64 
+ Sent 8982 bytes 85 pkt (dropped 0, overlimits 0 requeues 0) 
+ backlog 0b 0p requeues 0
+  maxpacket 190 drop_overlimit 0 new_flow_count 84 ecn_mark 0
+  new_flows_len 1 old_flows_len 0

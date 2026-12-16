@@ -1,0 +1,17 @@
+{
+  "interface": "enp0s31f6",
+  "amostras": 23,
+  "inicio": "2026-12-15T20:20:34",
+  "fim": "2026-12-15T20:20:56",
+  "cpu_percent_medio": 5.0739,
+  "tx_Mbps_medio": 0.9996,
+  "rx_Mbps_medio": 0.0288,
+  "tx_Mbps_medio_download": 2.8312,
+  "tx_pacotes_s_medio": 89.7478,
+  "tx_descartes_interface": 0,
+  "descartes_qdisc": 0,
+  "pings": 23,
+  "pings_perdidos": 0,
+  "perda_ping_percent": 0.0,
+  "ping_mediano_ms": 168.0
+}
